@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="it" data-logo="A">
+<html lang="it" data-logo="E">
 <head>
 <meta charset="utf-8">
 <title>TBF, sala registrazione e prove a Torrione</title>
@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex"><!-- bozza: togliere quando va online davvero -->
 <meta property="og:type" content="website"><meta property="og:locale" content="it_IT"><meta property="og:url" content="https://advfmosca.github.io/tbf/">
 <meta property="og:title" content="TBF, sala registrazione e prove a Torrione"><meta property="og:description" content="Registra, prova, crea. Uno spazio per giovani artisti e menti creative.">
-<meta property="og:image" content="https://advfmosca.github.io/tbf/img/anteprima.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image" content="https://advfmosca.github.io/tbf/img/anteprima-2.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0c0d0e">
 <link rel="icon" type="image/webp" href="img/scintilla.webp">
@@ -15,7 +15,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Familjen+Grotesk:wght@400;600;700&display=swap">
 <style>
 :root{--carta:#dfe2e1;--chiaro:#eef0ef;--ink:#0c0d0e;--grigio:#474d50;--acc:#ff5a1a;--ease:cubic-bezier(.2,.8,.2,1)}
-[data-logo=B]{--acc:#ff4fb4}[data-logo=C]{--acc:#5cf23f}[data-logo=D]{--acc:#a9bcc8}
+[data-logo=B]{--acc:#ff4fb4}[data-logo=C],[data-logo=F]{--acc:#5cf23f}[data-logo=D]{--acc:#a9bcc8}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--carta);color:var(--ink);font:17px/1.55 "Familjen Grotesk",system-ui,sans-serif;overflow-x:clip;color-scheme:light}
@@ -35,7 +35,7 @@ section{padding-block:clamp(64px,9vw,120px)}
 /* selettore di bozza */
 .bozza{background:var(--ink);color:#fff;font-size:.94rem}
 .bozza .w{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;padding-block:6px}
-.bozza div div{display:flex;gap:4px}
+.bozza div div{display:flex;flex-wrap:wrap;gap:0 4px}
 .bozza button{font:600 .94rem/1 inherit;font-family:inherit;min-height:44px;padding:0 13px;background:none;color:#fff;border:0;border-bottom:3px solid transparent;cursor:pointer}
 .bozza button[aria-pressed=true]{border-color:var(--acc)}
 .bozza :focus-visible{outline-color:#fff;outline-offset:-3px}
@@ -123,14 +123,14 @@ footer p{margin:18px auto 0}
 <body>
 <!-- BOZZA: togliere questo blocco quando il logo è scelto e fissare data-logo su <html> -->
 <div class="bozza" id="bozza"><div class="w"><span>Bozza, prova i loghi:</span><div role="group" aria-label="Scegli il logo da provare">
-<button type="button" data-l="A" aria-pressed="true">Cromo</button><button type="button" data-l="B" aria-pressed="false">Glitter</button><button type="button" data-l="C" aria-pressed="false">Ossa</button><button type="button" data-l="D" aria-pressed="false">Gotico</button></div></div></div>
+<button type="button" data-l="E" aria-pressed="true">Cromo e mostriciattolo</button><button type="button" data-l="F" aria-pressed="false">B di osso</button><button type="button" data-l="A" aria-pressed="false">Cromo</button><button type="button" data-l="B" aria-pressed="false">Glitter</button><button type="button" data-l="C" aria-pressed="false">Ossa</button><button type="button" data-l="D" aria-pressed="false">Gotico</button></div></div></div>
 
-<header><div class="w"><a href="#inizio" aria-label="TBF, torna all'inizio"><img data-s src="img/logo-s-A.webp" width="520" height="375" alt="TBF"></a>
+<header><div class="w"><a href="#inizio" aria-label="TBF, torna all'inizio"><img data-s src="img/logo-s-E.webp" width="520" height="385" alt="TBF"></a>
 <nav aria-label="Menu"><a href="#servizi">Cosa facciamo</a><a href="#merch">Merch</a><a href="#dove">Dove siamo</a><a class="b" href="#scrivici" data-scelta="c1">Prenota la sala</a></nav></div></header>
 
 <main>
 <section class="hero" id="inizio"><div class="w"><div><h1>Registra, prova, crea</h1><p>Uno spazio a Torrione per giovani artisti e menti creative. Gusto trap, testa libera.</p><div class="cta"><a class="b" href="#scrivici" data-scelta="c1">Prenota la sala</a><a class="b v" href="#servizi">Cosa facciamo</a></div></div>
-<img class="logo" data-g src="img/logo-A.webp" width="1200" height="866" alt="Logo TBF" fetchpriority="high"></div></section>
+<img class="logo" data-g src="img/logo-E.webp" width="1200" height="888" alt="Logo TBF" fetchpriority="high"></div></section>
 
 <section id="servizi" style="padding-top:clamp(40px,5vw,70px)"><div class="w"><h2 class="r">Porta l’idea, il resto si fa qui</h2><div class="serv">
 <div class="sala r"><img src="img/microfono.webp" width="243" height="560" alt="" loading="lazy"><div><h3>Sala registrazione e sala prove</h3><p>Entri, provi, registri. Da solo o con chi suona e canta con te.</p><a class="link" href="#scrivici" data-scelta="c1">Chiedi quando è libera</a></div></div>
@@ -153,7 +153,7 @@ footer p{margin:18px auto 0}
 <section class="acc dove" id="dove"><div class="w"><h2 class="r">Siamo a Torrione, vicino al liceo De Sanctis</h2><div class="vie"><div><h3>Metro</h3><p>Torrione è servita dalla metropolitana di Salerno.</p></div><div><h3>Autobus</h3><p>Il quartiere si raggiunge facilmente con i mezzi.</p></div><div><h3>Auto</h3><p>C’è un parcheggio comodo da raggiungere.</p></div></div><a class="b" href="https://www.google.com/maps/search/?api=1&query=Liceo+De+Sanctis+Torrione+Salerno" target="_blank" rel="noopener">Apri la mappa della zona</a></div></section>
 </main>
 
-<footer><div class="w"><img class="logo" data-g src="img/logo-A.webp" width="1200" height="866" alt="TBF" loading="lazy"><a class="b" href="#scrivici" data-scelta="c5">Vieni a trovarci</a><p>TBF, Torrione, Salerno</p></div></footer>
+<footer><div class="w"><img class="logo" data-g src="img/logo-E.webp" width="1200" height="888" alt="TBF" loading="lazy"><a class="b" href="#scrivici" data-scelta="c5">Vieni a trovarci</a><p>TBF, Torrione, Salerno</p></div></footer>
 <div class="barra" id="barra"><a class="b" href="#scrivici" data-scelta="c1">Prenota la sala</a></div>
 
 <script>
@@ -162,17 +162,17 @@ footer p{margin:18px auto 0}
 const WHATSAPP='';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 document.documentElement.classList.add('js');
-const maglia=(c,b)=>`<div class="tee r"><svg viewBox="0 0 400 420" aria-hidden="true"><path d="M138 34 60 66 8 158l62 34 22-34v234h216V158l22 34 62-34-52-92-78-32c-10 26-32 40-62 40s-52-14-62-40Z" fill="${c}" stroke="${b}" stroke-width="3" stroke-linejoin="round"/><path d="M127 39c12 32 38 48 73 48s61-16 73-48M92 158l-3-40M308 158l3-40" fill="none" stroke="${b}" stroke-width="3" stroke-linecap="round"/></svg><img class="st" data-g src="img/logo-A.webp" width="1200" height="866" alt="Maglietta con il logo TBF" loading="lazy"></div>`;
+const maglia=(c,b)=>`<div class="tee r"><svg viewBox="0 0 400 420" aria-hidden="true"><path d="M138 34 60 66 8 158l62 34 22-34v234h216V158l22 34 62-34-52-92-78-32c-10 26-32 40-62 40s-52-14-62-40Z" fill="${c}" stroke="${b}" stroke-width="3" stroke-linejoin="round"/><path d="M127 39c12 32 38 48 73 48s61-16 73-48M92 158l-3-40M308 158l3-40" fill="none" stroke="${b}" stroke-width="3" stroke-linecap="round"/></svg><img class="st" data-g src="img/logo-E.webp" width="1200" height="888" alt="Maglietta con il logo TBF" loading="lazy"></div>`;
 $('#tees').innerHTML=maglia('#17191b','#4d5356')+maglia('#f4f5f4','#a9afb1');
 function logo(k,anima){
   document.documentElement.dataset.logo=k;
   $$('[data-g]').forEach(i=>i.src=`img/logo-${k}.webp`);$$('[data-s]').forEach(i=>i.src=`img/logo-s-${k}.webp`);
   $$('.bozza button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===k));
   if(anima){document.body.classList.remove('cambio');void document.body.offsetWidth;document.body.classList.add('cambio')}
-  try{localStorage.setItem('tbf-logo',k)}catch(e){}
+  try{localStorage.setItem('tbf-logo-2',k)}catch(e){}
 }
 $$('.bozza button').forEach(b=>b.onclick=()=>logo(b.dataset.l,true));
-try{const k=localStorage.getItem('tbf-logo');if(k&&'ABCD'.includes(k)&&$('#bozza'))logo(k)}catch(e){}
+try{const k=localStorage.getItem('tbf-logo-2');if(k&&'ABCDEF'.includes(k)&&$('#bozza'))logo(k)}catch(e){}
 function testo(){
   const n=$('#nome').value.trim(),t=$('#note').value.trim(),c=$('input[name=cosa]:checked').value;
   const m=`Ciao TBF${n?', sono '+n:''}!\n${c}.${t?'\n'+t:''}`;
